@@ -9,6 +9,14 @@ TVBox / 影视仓添加订阅时可按需选择；以下旧订阅地址均保持
 - jsDelivr 加速：https://cdn.jsdelivr.net/gh/taboo-hash/tvbox@main/newwex-20261217.json
 - 说明：按两张截图保留 26 个站点，未覆盖 `newwex.json`；截图中的“快映、片库、文采”分别对应原配置中的“快影、盘库、文才”，仅显示名称做了对齐。
 
+## 20261218 kstore 26 精简猫源订阅
+
+- 组合订阅 JSON：https://raw.githubusercontent.com/taboo-hash/tvbox/main/kstore-26-cat-20261218.json
+- JSON MD5：1e1affc592ecace0b295af0092fd5fb4
+- 猫源脚本：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat26-lite.js.md5
+- 猫源 MD5：64f1a726d83986816abbf4add1f9edbb
+- 说明：基于 kstore 原始 `index.js` 与远程真身生成，脚本层过滤为截图中的 26 个站点；组合 JSON 同时只保留 26 个 `sites`，并把 `spider` 指向该猫源。若 App 仍合并本地旧站点，需删除旧源、清除缓存后重新导入。
+
 ## 20261218 kstore 全量（97 个站点）
 
 - JSON 订阅地址：https://raw.githubusercontent.com/taboo-hash/tvbox/main/kstore-full-20261218.json

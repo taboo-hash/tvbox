@@ -1,3 +1,9 @@
+kstore 26 精简猫源组合 JSON：
+https://raw.githubusercontent.com/taboo-hash/tvbox/main/kstore-26-cat-20261218.json
+
+kstore 26 精简猫源组合 JSON MD5：
+1e1affc592ecace0b295af0092fd5fb4
+
 kstore 全量 JSON（97 个站点，已移除 ads）：
 https://raw.githubusercontent.com/taboo-hash/tvbox/main/kstore-full-20261218.json
 

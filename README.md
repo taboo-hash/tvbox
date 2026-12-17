@@ -9,6 +9,14 @@ TVBox / 影视仓添加订阅时可按需选择；以下旧订阅地址均保持
 - jsDelivr 加速：https://cdn.jsdelivr.net/gh/taboo-hash/tvbox@main/newwex-20261217.json
 - 说明：按两张截图保留 26 个站点，未覆盖 `newwex.json`；截图中的“快映、片库、文采”分别对应原配置中的“快影、盘库、文才”，仅显示名称做了对齐。
 
+## 猫源订阅（index.js.md5）
+
+- 猫源订阅地址：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js.md5
+- 猫源 JS 地址：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js
+- 猫源 MD5：b760e9e6d6b32749f979affdc680eaee
+- 订阅地址合集：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat-subscription.txt
+- 说明：猫源脚本与站点 JSON 配置分开使用；有单独“猫源 / JS 源”入口时填写 `.md5` 地址，“配置地址 / 订阅地址”入口填写 `newwex-20261217.json`。
+
 ## 王小二精简
 
 - 订阅地址：https://raw.githubusercontent.com/taboo-hash/tvbox/main/newwex-20261213.json

@@ -1,6 +1,12 @@
 {
   "catpaw": {
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/payload.js",
+    "url": "https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/payload.js",
+    "urls": [
+      "https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/payload.js",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/payload.js",
+      "https://ghproxy.net/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/payload.js",
+      "https://mirror.ghproxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/payload.js"
+    ],
     "md5": "1bcfdee7fff9b5a26d8187ddde8603dc",
     "size": 6850717,
     "threads": 1

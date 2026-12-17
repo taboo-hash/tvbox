@@ -1,0 +1,14 @@
+猫源订阅地址：
+https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js.md5
+
+猫源 JS 地址：
+https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js
+
+猫源 MD5：
+b760e9e6d6b32749f979affdc680eaee
+
+26 站点 JSON 配置地址：
+https://raw.githubusercontent.com/taboo-hash/tvbox/main/newwex-20261217.json
+
+JSON MD5：
+83600750a5093c5f34552c4e16840e0f

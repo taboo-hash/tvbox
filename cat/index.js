@@ -21,14 +21,14 @@ const https = require('node:https');
 const crypto = require('node:crypto');
 
 // 读取远程配置的固定地址。配置地址变化时只需要改这个常量，不需要改逻辑。
-const CONFIG_URL = 'http://ossone.baicanuc.cn/ossfiles/1768320816/nodejs.txt';
+const CONFIG_URL = 'https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/nodejs.txt';
 
 // 远程配置不可用，或者里面还没有 catpaw 字段时，用这个内置版本兜底。
 const FALLBACK = {
-  url: 'https://oss4liview.moji.com/thd_file/2026/12/16/d21e1e45b1d403d511cb5212d821c2b0.jpg',
-  md5: 'cc4b77c11395a37ce222e363ecb7cfd1',
-  size: 6847011,
-  threads: 8
+  url: 'https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/payload.js',
+  md5: '1bcfdee7fff9b5a26d8187ddde8603dc',
+  size: 6850717,
+  threads: 1
 };
 
 let cacheDir = '';

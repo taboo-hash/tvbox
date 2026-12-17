@@ -4,17 +4,14 @@ TVBox / 影视仓添加订阅时可按需选择；以下旧订阅地址均保持
 
 ## 20261218 kstore 26 精简猫源（Gitee 国内直连）
 
-- 推荐猫源脚本地址：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/kstore26-v2.js
-- 猫源校验文件（不要把 `.md5` 本身当作订阅地址）：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/kstore26-v2.js.md5
-- 猫源脚本 MD5：a0c3af28710a8fdf86c3b48b7b903dc4
 - 组合订阅 JSON：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/kstore-26-gitee.json
 - JSON MD5：06b89767137883fb9c6c8786217ba057
-- 直连 JSON（不经过 Gitee 猫源脚本 MD5 校验）：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/kstore-26-gitee-direct.json
-- 直连 JSON MD5：1f13d9a76251cef50ca7a49bd862fe6d
+- 猫源订阅地址：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/gitee-cat26.js.md5
+- 猫源脚本 MD5：a0c3af28710a8fdf86c3b48b7b903dc4
 - 远程配置：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/nodejs.txt
 - 过滤版真身 MD5：1bcfdee7fff9b5a26d8187ddde8603dc
 - Gitee 仓库：https://gitee.com/tabooss/tvbox-kstore-26
-- 说明：基于 kstore 原始 `index.js` 与远程真身生成，脚本层过滤为截图中的 26 个站点；组合 JSON 同时只保留 26 个 `sites`，并把 `spider` 指向 Gitee 猫源。若 App 仍合并本地旧站点，需删除旧源、清除缓存后重新导入。旧版 `gitee-cat26.js` 若提示 MD5 不一致，请改用版本化新文件名 `kstore26-v2.js`，或使用直连 JSON。
+- 说明：基于 kstore 原始 `index.js` 与远程真身生成，脚本层过滤为截图中的 26 个站点；组合 JSON 同时只保留 26 个 `sites`，并把 `spider` 指向 Gitee 猫源。若 App 仍合并本地旧站点，需删除旧源、清除缓存后重新导入。
 
 ## 王小二精简
 

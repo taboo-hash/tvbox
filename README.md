@@ -13,9 +13,10 @@ TVBox / 影视仓添加订阅时可按需选择；以下旧订阅地址均保持
 
 - 猫源订阅地址：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js.md5
 - 猫源 JS 地址：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js
-- 猫源 MD5：b760e9e6d6b32749f979affdc680eaee
+- 猫源 MD5：bcaf11325d4ae815f4f7216bdbc661f8
+- 过滤版真身 MD5：1bcfdee7fff9b5a26d8187ddde8603dc
 - 订阅地址合集：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat-subscription.txt
-- 说明：猫源脚本与站点 JSON 配置分开使用；有单独“猫源 / JS 源”入口时填写 `.md5` 地址，“配置地址 / 订阅地址”入口填写 `newwex-20261217.json`。
+- 说明：该猫源已在脚本层过滤为截图中的 26 个站点；有单独“猫源 / JS 源”入口时填写 `.md5` 地址，“配置地址 / 订阅地址”入口也可填写 `newwex-20261217.json`。若 App 仍显示旧站点，请清除该源缓存或重新导入。
 
 ## 王小二精简
 

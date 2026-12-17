@@ -6,8 +6,8 @@ TVBox / 影视仓添加订阅时可按需选择；以下旧订阅地址均保持
 
 - 组合订阅 JSON：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/kstore-26-gitee.json
 - JSON MD5：06b89767137883fb9c6c8786217ba057
-- 猫源订阅地址：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/gitee-cat26.js.md5
-- 猫源脚本 MD5：a0c3af28710a8fdf86c3b48b7b903dc4
+- 猫源订阅地址：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/payload.js
+- 猫源脚本 MD5：1bcfdee7fff9b5a26d8187ddde8603dc
 - 远程配置：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/nodejs.txt
 - 过滤版真身 MD5：1bcfdee7fff9b5a26d8187ddde8603dc
 - Gitee 仓库：https://gitee.com/tabooss/tvbox-kstore-26

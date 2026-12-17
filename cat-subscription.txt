@@ -1,32 +1,29 @@
-猫源订阅地址（GitHub 直连，cat27 多镜像故障转移）：
+kstore 全量 JSON（97 个站点，已移除 ads）：
+https://raw.githubusercontent.com/taboo-hash/tvbox/main/kstore-full-20261218.json
+
+kstore 全量 JSON MD5：
+dfde8095969b961d5fcd54a176086e72
+
+kstore 全量猫源引导：
+https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/kstore-full.js.md5
+
+kstore 全量猫源 MD5：
+b760e9e6d6b32749f979affdc680eaee
+
+26 站点精简 JSON：
+https://raw.githubusercontent.com/taboo-hash/tvbox/main/newwex-20261217.json
+
+26 站点 JSON MD5：
+83600750a5093c5f34552c4e16840e0f
+
+26 站点猫源（cat27 多镜像故障转移）：
 https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat27.js.md5
 
-猫源订阅地址（国内加速，cat27）：
+26 站点猫源加速：
 https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat27.js.md5
-
-猫源订阅地址（cat26 备用）：
-https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat26.js.md5
-
-猫源订阅地址（旧文件名）：
-https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js.md5
-
-猫源订阅地址（GitHub 直连）：
-https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js.md5
-
-猫源 JS 地址：
-https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js
 
 cat27 引导脚本 MD5：
 64f1a726d83986816abbf4add1f9edbb
 
-cat26 引导脚本 MD5：
-4d7f429b859164d564c0af87b79063f6
-
 过滤版真身 MD5：
 1bcfdee7fff9b5a26d8187ddde8603dc
-
-26 站点 JSON 配置地址：
-https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/newwex-20261217.json
-
-JSON MD5：
-83600750a5093c5f34552c4e16840e0f

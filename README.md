@@ -2,13 +2,6 @@
 
 TVBox / 影视仓添加订阅时可按需选择；以下旧订阅地址均保持不变。
 
-## 20261217 截图精简（26 个站点）
-
-- 订阅地址：https://raw.githubusercontent.com/taboo-hash/tvbox/main/newwex-20261217.json
-- md5：83600750a5093c5f34552c4e16840e0f
-- jsDelivr 加速：https://cdn.jsdelivr.net/gh/taboo-hash/tvbox@main/newwex-20261217.json
-- 说明：按两张截图保留 26 个站点，未覆盖 `newwex.json`；截图中的“快映、片库、文采”分别对应原配置中的“快影、盘库、文才”，仅显示名称做了对齐。
-
 ## 20261218 kstore 26 精简猫源（Gitee 国内直连）
 
 - 组合订阅 JSON：https://gitee.com/tabooss/tvbox-kstore-26/raw/master/kstore-26-gitee.json
@@ -19,12 +12,6 @@ TVBox / 影视仓添加订阅时可按需选择；以下旧订阅地址均保持
 - 过滤版真身 MD5：1bcfdee7fff9b5a26d8187ddde8603dc
 - Gitee 仓库：https://gitee.com/tabooss/tvbox-kstore-26
 - 说明：基于 kstore 原始 `index.js` 与远程真身生成，脚本层过滤为截图中的 26 个站点；组合 JSON 同时只保留 26 个 `sites`，并把 `spider` 指向 Gitee 猫源。若 App 仍合并本地旧站点，需删除旧源、清除缓存后重新导入。
-
-## 20261218 kstore 全量（97 个站点）
-
-- JSON 订阅地址：https://raw.githubusercontent.com/taboo-hash/tvbox/main/kstore-full-20261218.json
-- JSON MD5：dfde8095969b961d5fcd54a176086e72
-- 说明：从 `https://9280.kstore.vip/newwex.json` 原样生成，保留全部 97 个站点及 spider、解析、直播等字段，仅移除 `ads` 广告字段；不覆盖 26 站点精简版和旧订阅。
 
 ## 王小二精简
 

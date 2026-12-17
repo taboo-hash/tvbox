@@ -5,7 +5,10 @@ https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js.md5
 https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js
 
 猫源 MD5：
-b760e9e6d6b32749f979affdc680eaee
+bcaf11325d4ae815f4f7216bdbc661f8
+
+过滤版真身 MD5：
+1bcfdee7fff9b5a26d8187ddde8603dc
 
 26 站点 JSON 配置地址：
 https://raw.githubusercontent.com/taboo-hash/tvbox/main/newwex-20261217.json

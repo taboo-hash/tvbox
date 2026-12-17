@@ -11,11 +11,12 @@ TVBox / 影视仓添加订阅时可按需选择；以下旧订阅地址均保持
 
 ## 猫源订阅（index.js.md5）
 
-- 猫源订阅地址（国内加速，优先使用，版本化防缓存）：https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat26.js.md5
-- 猫源订阅地址（国内加速，旧文件名）：https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js.md5
-- 猫源订阅地址（GitHub 直连）：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js.md5
-- 猫源 JS 地址：https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js
-- 猫源 MD5：4d7f429b859164d564c0af87b79063f6
+- 猫源订阅地址（GitHub 直连，cat27 多镜像故障转移）：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat27.js.md5
+- 猫源订阅地址（国内加速，cat27）：https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat27.js.md5
+- 猫源订阅地址（cat26 备用）：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat26.js.md5
+- 猫源订阅地址（旧文件名）：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js.md5
+- cat27 引导脚本 MD5：64f1a726d83986816abbf4add1f9edbb
+- cat26 引导脚本 MD5：4d7f429b859164d564c0af87b79063f6
 - 过滤版真身 MD5：1bcfdee7fff9b5a26d8187ddde8603dc
 - 订阅地址合集：https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat-subscription.txt
 - 说明：该猫源已在脚本层过滤为截图中的 26 个站点；有单独“猫源 / JS 源”入口时填写 `.md5` 地址，“配置地址 / 订阅地址”入口也可填写 `newwex-20261217.json`。若 App 仍显示旧站点，请清除该源缓存或重新导入。

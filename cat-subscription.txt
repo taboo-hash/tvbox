@@ -10,6 +10,15 @@ https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/kstore-full.js.md5
 kstore 全量猫源 MD5：
 b760e9e6d6b32749f979affdc680eaee
 
+26 站点精简猫源（专用文件名，GitHub 直连）：
+https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat26-lite.js.md5
+
+26 站点精简猫源（国内加速）：
+https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat26-lite.js.md5
+
+26 站点精简猫源 MD5：
+64f1a726d83986816abbf4add1f9edbb
+
 26 站点精简 JSON：
 https://raw.githubusercontent.com/taboo-hash/tvbox/main/newwex-20261217.json
 

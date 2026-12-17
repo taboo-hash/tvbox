@@ -19,6 +19,8 @@ TVBox / 影视仓添加订阅时可按需选择；以下旧订阅地址均保持
 
 ## 猫源订阅（index.js.md5）
 
+- 26 站点精简猫源（专用文件名，GitHub 直连）：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat26-lite.js.md5
+- 26 站点精简猫源（专用文件名，国内加速）：https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat26-lite.js.md5
 - 猫源订阅地址（GitHub 直连，cat27 多镜像故障转移）：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat27.js.md5
 - 猫源订阅地址（国内加速，cat27）：https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat27.js.md5
 - 猫源订阅地址（cat26 备用）：https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat26.js.md5

@@ -1,4 +1,7 @@
-猫源订阅地址（国内加速，优先使用）：
+猫源订阅地址（国内加速，优先使用，版本化防缓存）：
+https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/cat26.js.md5
+
+猫源订阅地址（国内加速，旧文件名）：
 https://gh-proxy.com/https://raw.githubusercontent.com/taboo-hash/tvbox/main/cat/index.js.md5
 
 猫源订阅地址（GitHub 直连）：
